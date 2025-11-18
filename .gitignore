@@ -1,0 +1,57 @@
+# Rust
+/target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Config (keep template, ignore actual)
+config.json
+
+# Models (too large for git)
+models/*.onnx
+models/*.pb
+models/*.bin
+models/parakeet-*/
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Installer outputs
+installer/*.exe
+installer/KemosabeSTT-Setup-*.exe
+
+# Test files
+*.wav
+*.mp3
+test-audio/
+
+# Data directories
+data/
+ProgramData/
+
+# Windows
+$RECYCLE.BIN/
+Desktop.ini
+
+# Temp
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,25 @@
+[package]
+name = "kemosabe-stt-cli"
+version = "1.0.0"
+edition = "2021"
+authors = ["Kemosabe STT Team"]
+description = "CLI tool for Kemosabe STT service"
+
+[[bin]]
+name = "kemosabe-cli"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+
+# CLI
+clap = { version = "4.5", features = ["derive"] }
+reqwest = { version = "0.12", features = ["json"] }
+base64 = "0.22"
+colored = "2.1"
+
+# Audio file handling
+hound = "3.5"
